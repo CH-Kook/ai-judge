@@ -1,0 +1,11 @@
+name = "poster-judge-proxy"
+main = "cloudflare-worker.js"
+compatibility_date = "2026-10-01"
+
+[vars]
+# 본인의 GitHub Pages 주소로 바꾸세요 (경로 없이 origin만). 여러 개면 쉼표로 구분.
+ALLOWED_ORIGINS = "https://내아이디.github.io"
+
+# GEMINI_API_KEY, CLASS_CODE 는 여기에 적지 말고 아래 명령으로 등록합니다 (파일에 남지 않음):
+#   npx wrangler secret put GEMINI_API_KEY
+#   npx wrangler secret put CLASS_CODE
